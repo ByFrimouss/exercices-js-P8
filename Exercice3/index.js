@@ -2,7 +2,7 @@
 // // VERSION SIMPLE
 // // ===========================
 
-// // Ccalcule la moyenne d'un tableau de nombres
+// // Calcule la moyenne d'un tableau de nombres
 // function calculateAverage(numbers = []) {
 //   // Vérifie si le tableau est vide ou non fourni
 //   if (!numbers || numbers.length === 0) {
