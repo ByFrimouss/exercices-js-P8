@@ -1,25 +1,17 @@
 // On récupère l'élément d'affichage
 const display = document.getElementById("display");
 
-/**
- * Ajoute une valeur (chiffre ou opérateur) à l'affichage
- * @param {string} value - La valeur à ajouter (ex: '5', '+')
- */
+// Ajoute une valeur (chiffre ou opérateur) à l'affichage
 function appendToDisplay(value) {
   display.value += value;
 }
 
-/**
- * Efface complètement l'affichage
- */
+// Efface complètement l'affichage
 function clearDisplay() {
   display.value = "";
 }
 
-/**
- * Évalue l'expression et affiche le résultat
- * Gère les erreurs et notamment la division par zéro
- */
+// Évalue l'expression et affiche le résultat, gère les erreurs et la division par zéro
 function calculateResult() {
   try {
     const expression = display.value;
